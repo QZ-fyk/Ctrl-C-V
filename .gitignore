@@ -1,6 +1,8 @@
 node_modules/
 dist/
+target/
 .env
 *.local
 .DS_Store
 Thumbs.db
+安装包/
