@@ -1,0 +1,28 @@
+.bar {
+  display: flex;
+  align-items: center;
+  height: 36px;
+  padding: 0 4px;
+  gap: 8px;
+  flex-shrink: 0;
+  font-size: var(--font-size-sm);
+  color: var(--color-text-secondary);
+}
+
+.label {
+  font-size: 14px;
+}
+
+.select {
+  font-size: var(--font-size-sm);
+  color: var(--color-text-secondary);
+  border: 1px solid var(--color-border);
+  border-radius: var(--radius-sm);
+  padding: 2px 6px;
+  background: transparent;
+  cursor: pointer;
+}
+
+.count {
+  margin-left: auto;
+}

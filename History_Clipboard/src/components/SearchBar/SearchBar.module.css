@@ -1,0 +1,43 @@
+.container {
+  display: flex;
+  align-items: center;
+  height: 40px;
+  background: var(--color-surface);
+  border: 1px solid var(--color-border);
+  border-radius: 8px;
+  padding: 0 8px;
+  flex-shrink: 0;
+}
+
+.container:focus-within {
+  border-color: var(--color-primary);
+}
+
+.icon {
+  font-size: 16px;
+  margin-right: 8px;
+  opacity: 0.5;
+}
+
+.input {
+  flex: 1;
+  font-size: var(--font-size-lg);
+  background: transparent;
+}
+
+.input::placeholder {
+  color: var(--color-text-secondary);
+}
+
+.clear {
+  font-size: 20px;
+  color: var(--color-text-secondary);
+  padding: 4px;
+  border-radius: var(--radius-sm);
+  line-height: 1;
+}
+
+.clear:hover {
+  color: var(--color-text);
+  background: var(--color-surface-hover);
+}
